@@ -21,10 +21,10 @@ I'm completing a B.Tech at **Mirai School of Technology** (Delhi and Jaipur, Ind
 ## Merged upstream
 
 <!-- upstream:start -->
-[13 pull requests merged](https://github.com/search?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged+-user%3APushkar-Shahi&type=pullrequests) into 8 open-source projects that other people maintain.
+[14 pull requests merged](https://github.com/search?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged+-user%3APushkar-Shahi&type=pullrequests) into 8 open-source projects that other people maintain.
 
+- **[WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (3 merged)<br />[Count uploads within individual course dates on user profiles](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7321)
 - **[wikimedia/sentencex](https://github.com/wikimedia/sentencex/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (3 merged)<br />[fix(de): recognize month continuation followed by punctuation](https://github.com/wikimedia/sentencex/pull/86)
-- **[WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (2 merged)<br />[Fix infinite loop memory leak in TimesliceManager when TIMESLICE\_DURATION is 0 or unset](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7298)
 - **[internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (1 merged)<br />[refactor(lists): migrate web.ctx.site to site ContextVar in lists.py (#13966)](https://github.com/internetarchive/openlibrary/pull/14223)
 - **[yeongseon/azure-functions-cookbook-python](https://github.com/yeongseon/azure-functions-cookbook-python/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (1 merged)<br />[docs(ai): add an Azure-native agent learning path across existing recipes](https://github.com/yeongseon/azure-functions-cookbook-python/pull/449)
 - **[kornia/kornia-rs](https://github.com/kornia/kornia-rs/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (1 merged)<br />[fix(algebra): prevent small-angle cancellation in SO3F32 Jacobians](https://github.com/kornia/kornia-rs/pull/1235)
