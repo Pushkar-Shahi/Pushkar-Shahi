@@ -5375,4 +5375,88 @@ vertex 52.1 6.1 2.5
 vertex 52.1 6.9 2.5
 endloop
 endfacet
+facet normal 0 0 -1
+outer loop
+vertex 52.1 4.1 0
+vertex 52.1 4.9 0
+vertex 52.9 4.9 0
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 52.1 4.1 0
+vertex 52.9 4.9 0
+vertex 52.9 4.1 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52.1 4.1 8
+vertex 52.9 4.1 8
+vertex 52.9 4.9 8
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 52.1 4.1 8
+vertex 52.9 4.9 8
+vertex 52.1 4.9 8
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 4.1 0
+vertex 52.9 4.1 0
+vertex 52.9 4.1 8
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 52.1 4.1 0
+vertex 52.9 4.1 8
+vertex 52.1 4.1 8
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 4.1 0
+vertex 52.9 4.9 0
+vertex 52.9 4.9 8
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 52.9 4.1 0
+vertex 52.9 4.9 8
+vertex 52.9 4.1 8
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 4.9 0
+vertex 52.1 4.9 0
+vertex 52.1 4.9 8
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 52.9 4.9 0
+vertex 52.1 4.9 8
+vertex 52.9 4.9 8
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 4.9 0
+vertex 52.1 4.1 0
+vertex 52.1 4.1 8
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 52.1 4.9 0
+vertex 52.1 4.1 8
+vertex 52.1 4.9 8
+endloop
+endfacet
 endsolid contributions
