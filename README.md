@@ -21,8 +21,9 @@ I'm completing a B.Tech at **Mirai School of Technology** (Delhi and Jaipur, Ind
 ## Merged upstream
 
 <!-- upstream:start -->
-[14 pull requests merged](https://github.com/search?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged+-user%3APushkar-Shahi&type=pullrequests) into 8 open-source projects that other people maintain.
+[15 pull requests merged](https://github.com/search?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged+-user%3APushkar-Shahi&type=pullrequests) into 9 open-source projects that other people maintain.
 
+- **[internetarchive/openlibrary-bots](https://github.com/internetarchive/openlibrary-bots/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (1 merged)<br />[Remove stale ia-bulkmarc-bot directory](https://github.com/internetarchive/openlibrary-bots/pull/456)
 - **[WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (3 merged)<br />[Count uploads within individual course dates on user profiles](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7321)
 - **[wikimedia/sentencex](https://github.com/wikimedia/sentencex/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (3 merged)<br />[fix(de): recognize month continuation followed by punctuation](https://github.com/wikimedia/sentencex/pull/86)
 - **[internetarchive/openlibrary](https://github.com/internetarchive/openlibrary/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (1 merged)<br />[refactor(lists): migrate web.ctx.site to site ContextVar in lists.py (#13966)](https://github.com/internetarchive/openlibrary/pull/14223)
