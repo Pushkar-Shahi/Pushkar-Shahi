@@ -38,6 +38,7 @@ I'm a first-year B.Tech student at **Mirai School of Technology** (India), build
 
 | Project | Engineering focus |
 | --- | --- |
+| [Iris MLOps Pipeline](https://github.com/Pushkar-Shahi/End-to-End-ML-Projects) | AI-assisted educational reference project: training and evaluation, MLflow, FastAPI, Docker, CI and drift checks. |
 | [ReconAI](https://github.com/Pushkar-Shahi/Codefeasta-Hackathon) | Deterministic financial matching, advisory Gemini integration and offline fallback; FastAPI, React, Docker. |
 | [Background Remover](https://github.com/Pushkar-Shahi/Background_Remover) | Image/video inference with rembg, ONNX Runtime, OpenCV and FFmpeg. |
 | [GSoC PR Tracker](https://github.com/Pushkar-Shahi/Gsoc_pr_tracker) | Issue discovery, policy-aware worktree workflows, PostgreSQL and CI. |
