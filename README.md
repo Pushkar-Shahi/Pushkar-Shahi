@@ -1,6 +1,6 @@
 <picture>
   <source media="(min-width: 1100px)" srcset="assets/hero-wide.svg" />
-  <img src="assets/hero-compact.svg" width="100%" alt="Pushkar Shahi, MLOps and AI systems engineer, B.Tech student at Mirai School of Technology. A model moves through data, train, register, deploy and monitor." />
+  <img src="assets/hero-compact.svg" width="100%" alt="Pushkar Shahi, AI engineering and MLOps learner, B.Tech student at Mirai School of Technology. A model moves through data, train, register, deploy and monitor." />
 </picture>
 
 <p align="center">
@@ -12,11 +12,11 @@
 
 ## About
 
-I'm completing a B.Tech at **Mirai School of Technology** (Delhi and Jaipur, India). I build self-hosted multi-agent automation, MLOps pipelines and local LLM infrastructure with Docker, Ollama and n8n, cutting recurring cloud API costs while keeping full control of compute.
+I'm a first-year B.Tech student at **Mirai School of Technology** (India), building practical AI systems, self-hosted LLM infrastructure and reproducible software applications.
 
-- **Researching:** distributed ML pipelines, local LLM fine-tuning and evaluation
-- **Open to:** AI/MLOps roles, research collaborations and high-impact projects
-- **How I work:** sovereign compute, reproducible environments, no dependency on paid cloud APIs
+- **Open to:** remote AI Engineering, ML Engineering and MLOps internships.
+- **Building with:** Python, FastAPI, Docker, Linux, Ollama, n8n, OpenCV and GitHub Actions.
+- **Learning:** experiment tracking, model registries, monitoring, distributed ML and Kubernetes.
 
 ## Merged upstream
 
@@ -34,30 +34,28 @@ I'm completing a B.Tech at **Mirai School of Technology** (Delhi and Jaipur, Ind
 - **[noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks/pulls?q=author%3APushkar-Shahi+is%3Apr+is%3Amerged)** (3 merged)<br />[refactor(flexi-content): remove unused imports and dead variables in edit.js](https://github.com/noruzzamans/gslider-blocks/pull/499)
 <!-- upstream:end -->
 
-## Projects
+## Selected projects
 
-<p align="center">
-  <a href="https://github.com/Pushkar-Shahi/HACKATHON_FINDER"><img src="assets/card-hackradar.svg" width="405" alt="HackRadar: finds hackathons across platforms and keeps track of every deadline. React, Hono, Cloudflare Workers, D1." /></a>
-  <a href="https://github.com/Pushkar-Shahi/QR-APP"><img src="assets/card-qrdrop.svg" width="405" alt="QRDrop: scan a QR code to send files browser to browser, without a server. TypeScript, React, WebRTC." /></a>
-  <a href="https://github.com/Pushkar-Shahi/Codefeasta-Hackathon"><img src="assets/card-reconai.svg" width="405" alt="ReconAI: matches bank statements to the ledger with rules, then a Gemini agent checks the rest. Python, FastAPI, React, Gemini." /></a>
-  <a href="https://github.com/Pushkar-Shahi/Mirai-Project"><img src="assets/card-clubs.svg" width="405" alt="Club Activities Tracker: multi-campus clubs with rotating QR check-in, rubric scoring and verifiable certificates. FastAPI, PostgreSQL, JavaScript." /></a>
-  <a href="https://github.com/Pushkar-Shahi/Background_Remover"><img src="assets/card-bgremover.svg" width="405" alt="Background Remover: removes backgrounds from images and video, on the GPU when one is available. Python, rembg, OpenCV, FFmpeg." /></a>
-  <a href="https://github.com/Pushkar-Shahi/JNU-HACKATHON"><img src="assets/card-integrity.svg" width="405" alt="Runtime Integrity Engine: anchors config file hashes on a local blockchain and flags tampering as it happens. Python, Solidity, Hardhat, Streamlit." /></a>
-</p>
+| Project | Engineering focus |
+| --- | --- |
+| [Iris MLOps Pipeline](https://github.com/Pushkar-Shahi/End-to-End-ML-Projects) | AI-assisted educational reference project: training and evaluation, MLflow, FastAPI, Docker, CI and drift checks. |
+| [ReconAI](https://github.com/Pushkar-Shahi/Codefeasta-Hackathon) | Deterministic financial matching, advisory Gemini integration and offline fallback; FastAPI, React, Docker. |
+| [Background Remover](https://github.com/Pushkar-Shahi/Background_Remover) | Image/video inference with rembg, ONNX Runtime, OpenCV and FFmpeg. |
+| [GSoC PR Tracker](https://github.com/Pushkar-Shahi/Gsoc_pr_tracker) | Issue discovery, policy-aware worktree workflows, PostgreSQL and CI. |
+| [HackRadar](https://github.com/Pushkar-Shahi/HACKATHON_FINDER) | Serverless event tracking with Cloudflare Workers and D1; manual or authorized sources. |
+| [Club Activities Tracker](https://github.com/Pushkar-Shahi/Mirai-Project) | Role-based backend, database migrations, QR check-in and certificates. |
+| [QRDrop](https://github.com/Pushkar-Shahi/QR-APP) | WebRTC file transfer with backpressure and tiered browser storage. [Try the demo](https://qr-application.riseinspirethrive2008.workers.dev/). |
 
-**[Try QRDrop live](https://qr-application.riseinspirethrive2008.workers.dev/)** on two devices.
+Other work (not linked to public code here):
 
-Also built, without a public repository:
+- **OpenClaw:** self-hosted automation on a Linux VPS with n8n and local Ollama/LLaMA models.
+- **Industrial Vision:** computer-vision defect inspection dashboard concept.
 
-- **OpenClaw:** self-hosted multi-agent automation on a Linux VPS with n8n and local Ollama/LLaMA models. 6+ pipelines, no paid API overhead.
-- **Industrial Vision:** real-time AI defect inspection with an 8-page dashboard and pass, defect and review status coding. Computer vision, FastAPI, React.
+## Technical toolkit
 
-## Toolbox
+**Used in projects:** Python, TypeScript, FastAPI, React, OpenCV, ONNX Runtime, PostgreSQL, Docker, Linux, Cloudflare Workers, GitHub Actions, Ollama and n8n.
 
-<picture>
-  <source media="(min-width: 1100px)" srcset="assets/toolbox-wide.svg" />
-  <img src="assets/toolbox-compact.svg" width="100%" alt="Languages: Python, JavaScript, TypeScript, HTML, CSS. Machine learning: PyTorch, OpenCV, MLflow, Hugging Face. Local AI: Ollama, n8n. Web and data: FastAPI, React, Node.js, Tailwind, PostgreSQL, Supabase. Infrastructure: Docker, Kubernetes, Linux, Cloudflare, GitHub Actions. Everyday tools: Git, Figma, VS Code." />
-</picture>
+**Currently learning:** MLflow, Kubernetes, distributed training and model evaluation.
 
 ## A year of contributions
 
