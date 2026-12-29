@@ -233,7 +233,7 @@ def icosahedron(svg, cx, cy, radius, frames=12, seconds=3.2):
 
 def hero(wide):
     w, h = (880, 450) if wide else (600, 650)
-    svg = Svg(w, h, "Pushkar Shahi, MLOps and AI systems engineer. A model moves through data, train, register, deploy and monitor.")
+    svg = Svg(w, h, "Pushkar Shahi, AI engineering & MLOps learner. A model moves through data, train, register, deploy and monitor.")
     svg.css = (".still{display:none}.flow{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}"
                "@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}.flow{animation:none}}")
     panel(svg)
@@ -244,13 +244,13 @@ def hero(wide):
 
     if wide:
         voxel_word(svg, "Pushkar Shahi", 42, 52, 9.8)
-        svg.text(42, 166, "MLOps and AI systems engineer", 30, font="display")
+        svg.text(42, 166, "AI engineering & MLOps learner", 30, font="display")
         svg.text(42, 198, "B.Tech student at Mirai School of Technology, India", 18, MUTED)
         xs, ys, a, label = [96, 268, 440, 612, 784], [302, 378], 44, 18
     else:
         voxel_word(svg, "Pushkar", 38, 52, 12.8)
         voxel_word(svg, "Shahi", 38, 164, 12.8)
-        svg.text(38, 303, "MLOps and AI systems engineer", 33, font="display")
+        svg.text(38, 303, "AI engineering & MLOps learner", 33, font="display")
         svg.text(38, 345, "B.Tech student at Mirai School", 27, MUTED)
         svg.text(38, 379, "of Technology, India", 27, MUTED)
         xs, ys, a, label = [66, 183, 300, 417, 534], [496, 555], 36, 25
