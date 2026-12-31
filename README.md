@@ -6,11 +6,11 @@
 </a>
 
 <p align="center">
-  <a href="models/ps-chip.stl"><strong>View in 3D</strong></a> ·
+  <a href="models/ps-chip.stl"><strong>3D model</strong></a> ·
+  <a href="models/README.md">Animation</a> ·
   <a href="https://pushkar-shahi.riseinspirethrive2008.workers.dev/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/pushkar-shahi-a081592a6/">LinkedIn</a> ·
-  <a href="mailto:riseinspirethrive2008@gmail.com">Email</a> ·
-  <a href="https://x.com/AffluentxTheOne">X</a>
+  <a href="mailto:riseinspirethrive2008@gmail.com">Email</a>
 </p>
 
 I'm a B.Tech student at **Mirai School of Technology** in India. I use **Python**, **FastAPI** and **Docker** to serve machine learning models and check how new inputs differ from the training data.
